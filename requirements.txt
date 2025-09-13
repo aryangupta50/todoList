@@ -1,2 +1,5 @@
 flask
+flask_sqlalchemy
+models
+werkzeug.security
 gunicorn
